@@ -1,0 +1,1 @@
+&copy; 2023 GYK4J. All Rights Reserved.
